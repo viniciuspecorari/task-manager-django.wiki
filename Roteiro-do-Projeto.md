@@ -35,7 +35,7 @@ Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django c
 > * Instale a lib: `pip install python-decouple`
 > * Dentro da árvore principal crie o arquivo `.env`
 > * Em **setup **> **settings** copie a chave SECRET_KEY e cole no arquivo `.env`. Troque o valor de SECRET_KEY para config("SECRET_KEY")
-> * Instale a lib `pip install dj-database-url` em **settings** altere o valor do objeto **DATABASE** para `{`
+> * Instale a lib `pip install dj-database-url` e em **settings** altere o valor do objeto **DATABASE** para `{`
     `"default": config(`
         `"DATABASE_URL", default=f'sqlite:///{BASE_DIR / "db.sqlite3"}', cast=db_url`
     `)`
