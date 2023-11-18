@@ -1,8 +1,7 @@
 # Bem-vindo ao wiki do task-manager-django!
-
 Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django com Python. Aqui terá todo o passo a passo e os comandos utilizados para a criação e estruturação e desenvolvimento do projeto.
 
-## Estrutura
+# Estrutura
 1. Ambiente Virtual:
 > * Criação: python -m venv .venv
 > * Ativando: .\.venv\Scripts\activate 
