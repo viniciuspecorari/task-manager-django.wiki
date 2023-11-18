@@ -23,8 +23,8 @@ Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django c
 2. Configurando uma página:
 > * Dentro da pasta **todos** crie uma pasta chamada **templates** 
 > * Dentro de **templates** crie um arquivo chamado home.html
-> * Dentro da pasta **todos** em **Views** crie um método que será a sua view e retorne a página home.html
-> * Dentro da pasta **setup** em **urls** configure uma nova rota `path("", home),`
+> * Dentro da pasta **todos** em **views** crie um método que será a sua view e retorne a página home.html
+> * Dentro da pasta **setup** em **urls** importe a view home `from todos.views import home` e configure uma nova rota `path("", home),`
 
 3. Configurando uma model (Banco de Dados):
 > * Dentro de **todos** em **models** crie a classe todo
