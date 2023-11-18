@@ -3,13 +3,13 @@ Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django c
 
 # Estrutura
 1. Ambiente Virtual:
-> * Criação: python -m venv .venv
-> * Ativando: .\.venv\Scripts\activate 
-> > * Desativar: .\.venv\Scripts\deactivate
+> * **Criação**: python -m venv .venv
+> * **Ativando**: `.\.venv\Scripts\activate`
+> * **Desativar**: `.\.venv\Scripts\deactivate`
 
 2. Instalando o Django:
-> * Django: pip install django
+> * **Instalação**: `pip install django`
 
 3. Criando Estrutura:
-> * Criando projeto: django-admin startproject setup
-> * Rodando: python manage.py runserver
+> * **Criando projeto**: `django-admin startproject setup`
+> * **Rodando**: `python manage.py runserver`
