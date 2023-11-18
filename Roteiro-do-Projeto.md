@@ -18,17 +18,25 @@ Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django c
 
 # Desenvolvimento
 1. Criando uma App:
-> * **Comando**: python manage.py startapp todos
+> * **Comando**: `python manage.py startapp todos`
 
 2. Configurando uma página:
 > * Dentro da pasta **todos** crie uma pasta chamada **templates** 
 > * Dentro de **templates** crie um arquivo chamado home.html
-> * Dentro da pasta **todos** em **Views** crie um método que será a sua view e retorne a página home.html:
-`def home(request):
-    return render(request, "todos/home.html")`
+> * Dentro da pasta **todos** em **Views** crie um método que será a sua view e retorne a página home.html
 > * Dentro da pasta **setup** em **urls** configure uma nova rota `path("", home),`
 
 3. Configurando uma model (Banco de Dados):
 > * Dentro de **todos** em **models** crie a classe todo
 > * Crie a migração da model: `python manage.py makemigrations`
 > * Inicialize as migrações do projeto: `python manage.py migrate`
+
+4. Isolando configurações e outros:
+> * Instale a lib: `pip install python-decouple`
+> * Dentro da árvore principal crie o arquivo `.env`
+> * Em **setup **> **settings** copie a chave SECRET_KEY e cole no arquivo `.env`. Troque o valor de SECRET_KEY para config("SECRET_KEY")
+> * Instale a lib `pip install dj-database-url` em **settings** altere o valor do objeto **DATABASE** para `{`
+    `"default": config(`
+        `"DATABASE_URL", default=f'sqlite:///{BASE_DIR / "db.sqlite3"}', cast=db_url`
+    `)`
+`}`
