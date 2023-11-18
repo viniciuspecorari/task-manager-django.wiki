@@ -29,11 +29,6 @@ Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django c
 > * Dentro da pasta **setup** em **urls** configure uma nova rota `path("", home),`
 
 3. Configurando uma model (Banco de Dados):
-> * Dentro de **todos** em **models** crie a classe todo:
-`class Todo(models.Model):
-    title = models.CharField(max_length=100, null=False, blank=False)
-    created_at = models.DateTimeField(auto_now_add=True, null=False, blank=False)
-    deadline = models.DateTimeField(null=False, blank=False)
-    finished_at = models.DateTimeField(null=True)`
+> * Dentro de **todos** em **models** crie a classe todo
 > * Crie a migração da model: `python manage.py makemigrations`
 > * Inicialize as migrações do projeto: `python manage.py migrate`
