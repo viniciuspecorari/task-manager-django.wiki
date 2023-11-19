@@ -1,5 +1,5 @@
 # Introdução
-Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django com Python. Aqui terá todo o passo a passo e os comandos utilizados para a criação e estruturação e desenvolvimento do projeto.
+Nessa Wiki apresento todo o roteiro de desenvolvimento de um projeto em Django com Python. Aqui terá todo o passo a passo e os comandos utilizados para a criação e estruturação e desenvolvimento do projeto. Confira o documento base: https://github.com/treinaweb/treinaweb-youtube-introducao-ao-django/blob/main/requirements.txt
 
 # Estrutura
 1. Ambiente Virtual:
